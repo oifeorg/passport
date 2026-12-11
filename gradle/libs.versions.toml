@@ -9,7 +9,7 @@ kotest-version = "6.2.7"
 coroutines-version = "1.11.0"
 kotlinx-serialization-version = "1.13.0"
 mockk-version = "1.14.13"
-ktlint-version = "14.2.0"
+ktlint-version = "15.0.0"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin-version" }
